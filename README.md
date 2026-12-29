@@ -9,6 +9,12 @@ FoodHub received more orders on weekends, yet weekday deliveries took **5.87 min
 
 The averages describe the orders in this dataset. Investigating weekday delays would require more information about factors such as distance, traffic, and driver availability.
 
+## How do cost and timing relate?
+
+![FoodHub correlation heatmap comparing order cost, preparation time, and delivery time. All three pairwise correlations are close to zero.](images/foodhub-heatmap.png)
+
+Preparation time and delivery time had a correlation of **0.011**. In this dataset, a longer wait in the kitchen gave little indication of how long delivery would take. Order cost also had weak correlations with preparation time (0.042) and delivery time (−0.030).
+
 ## Run the analysis
 
 The saved charts and results are available in the notebook. To reproduce them, obtain the original course dataset and place `foodhub_order.csv` in the repository root. The data file is excluded from version control.
