@@ -15,6 +15,12 @@ The averages describe the orders in this dataset. Investigating weekday delays w
 
 Preparation time and delivery time had a correlation of **0.011**. In this dataset, a longer wait in the kitchen gave little indication of how long delivery would take. Order cost also had weak correlations with preparation time (0.042) and delivery time (−0.030).
 
+## How does order cost vary by cuisine?
+
+Each panel shows order cost on the horizontal axis and the number of orders on the vertical axis. The panels share the same scale, so you can see how much more data is available for American and Japanese food than for Spanish or Vietnamese food.
+
+[![Fourteen order-cost histograms arranged in three columns. American and Japanese orders have the tallest peaks, while Spanish and Vietnamese orders are sparse.](images/order-cost-by-cuisine.png)](images/order-cost-by-cuisine.png)
+
 ## Run the analysis
 
 The saved charts and results are available in the notebook. To reproduce them, obtain the original course dataset and place `foodhub_order.csv` in the repository root. The data file is excluded from version control.
